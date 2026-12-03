@@ -15,8 +15,8 @@ export default function CyberMatrixHero() {
     let frame = 0;
     let tiles: HTMLDivElement[] = [];
     const createGrid = () => {
-      const cols = Math.max(1, Math.floor(grid.clientWidth / 48));
-      const rows = Math.max(1, Math.floor(grid.clientHeight / 48));
+      const cols = Math.min(100, Math.max(1, Math.floor(grid.clientWidth / 48)));
+      const rows = Math.min(60, Math.max(1, Math.floor(grid.clientHeight / 48)));
       grid.style.setProperty('--columns', String(cols));
       grid.style.setProperty('--rows', String(rows));
       const fragment = document.createDocumentFragment();

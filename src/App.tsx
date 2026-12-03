@@ -1,4 +1,54 @@
 import CyberMatrixHero from './components/ui/cyber-matrix-hero'
-import { ArrowUpRight } from 'lucide-react'
+import { ArrowUpRight, Award } from 'lucide-react'
 const projects = [{"title":"Active Directory Privilege Change Investigator","coverLines":["DIRECTORY","AUDIT"],"topics":["Active Directory","Event logs"],"art":"days","colors":{"cover":"#d3e6f1","type":"#171412","spine":"#557c91"},"text":"Investigate privileged group membership changes and Windows security events.","url":"https://github.com/cybrg4ever/ad-privilege-change-investigator"},{"title":"File Integrity Checker","coverLines":["FILE","INTEGRITY"],"topics":["Python","SHA-256"],"art":"path","colors":{"cover":"#e2daf0","type":"#171412","spine":"#78699f"},"text":"Detect file modifications, additions and deletions with hash-based monitoring.","url":"https://github.com/cybrg4ever/A-File-Integrity-Checker-for-Local-Folders"},{"title":"Versioned Backup & Recovery","coverLines":["BACKUP","RECOVERY"],"topics":["Python","Data protection"],"art":"lamp","colors":{"cover":"#d3e3d2","type":"#171412","spine":"#557c68"},"text":"Explore versioned backups, integrity verification and file restoration.","url":"https://github.com/cybrg4ever/versioned-backup-recovery"}]
-export default function App(){return <><header className="site-nav"><nav className="nav-inner" aria-label="Main"><a href="#top" className="font-mono font-bold tracking-tight text-green-400">CYBRG<span className="text-white">.SEC</span></a><div className="nav-links"><a href="#projects">Projects</a><a href="#about">About</a><a href="#skills">Skills</a><a href="https://github.com/cybrg4ever">GitHub ↗</a></div></nav></header><CyberMatrixHero/><section className="portfolio-content" id="projects"><span className="section-label">01 / Selected work</span><h2>Projects.</h2><div className="project-grid">{projects.map((p,i)=><article className="project" key={p.title}><span className="section-label">0{i+1} / {p.topics.join(' · ')}</span><h3>{p.title}</h3><p>{p.text}</p><a href={p.url}>View repository <ArrowUpRight size={16} className="inline"/></a></article>)}</div></section><section className="portfolio-content" id="about"><span className="section-label">02 / About</span><h2>Learning by building.</h2><p>My interests include cybersecurity, system administration, digital forensics and defensive security automation. I develop practical projects and study how systems work through controlled labs.</p></section><section className="portfolio-content" id="skills"><span className="section-label">03 / Technical focus</span><h2>Skills.</h2><div className="project-grid">{['Python & Bash','Linux & Windows','Active Directory','Security auditing','File integrity','Backup & recovery'].map(s=><div className="project" key={s}>{s}</div>)}</div></section><footer className="portfolio-content"><a href="https://github.com/cybrg4ever">CYBRG / GitHub ↗</a></footer></>}
+const certifications = [
+  [
+    "Certified Cyber Security Analyst (C3SA)",
+    "CyberWarFare Labs",
+    "October 2026",
+    "Network and web security, vulnerability analysis, cloud fundamentals and SOC operations."
+  ],
+  [
+    "Blue Team Fundamentals (BTF)",
+    "CyberWarFare Labs",
+    "October 2026",
+    "Security monitoring, threat hunting, threat intelligence, incident response and digital forensics."
+  ],
+  [
+    "Certified Multi-Cloud Red Team Analyst (MCRTA)",
+    "CyberWarFare Labs",
+    "October 2026",
+    "Cloud security assessment and MITRE Cloud ATT&CK."
+  ],
+  [
+    "Red Team Infrastructure Developer (CRT-ID)",
+    "CyberWarFare Labs",
+    "August 2026",
+    "Red team infrastructure and security operations."
+  ],
+  [
+    "Foundation Level Threat intelligence Analyst",
+    "arcX",
+    "August 2026",
+    "Threat intelligence foundations."
+  ],
+  [
+    "Ethical Hacker",
+    "Cisco",
+    "August 2026",
+    "Ethical hacking training."
+  ],
+  [
+    "Certified Ethical Hacker",
+    "Cisco Networking Academy",
+    "August 2026",
+    "Ethical hacking coursework and application security fundamentals."
+  ],
+  [
+    "HPTC",
+    "Haad TC",
+    "August 2025",
+    "Ethical hacking and penetration testing."
+  ]
+]
+export default function App(){return <><header className="site-nav"><nav className="nav-inner" aria-label="Main"><a href="#top" className="font-mono font-bold tracking-tight text-green-400">CYBRG<span className="text-white">.SEC</span></a><div className="nav-links"><a href="#projects">Projects</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#resume">Résumé</a><a href="https://github.com/cybrg4ever">GitHub ↗</a></div></nav></header><CyberMatrixHero/><section className="portfolio-content" id="projects"><span className="section-label">01 / Selected work</span><h2>Projects.</h2><div className="project-grid">{projects.map((p,i)=><article className="project" key={p.title}><span className="section-label">0{i+1} / {p.topics.join(' · ')}</span><h3>{p.title}</h3><p>{p.text}</p><a href={p.url}>View repository <ArrowUpRight size={16} className="inline"/></a></article>)}</div></section><section className="portfolio-content" id="about"><span className="section-label">02 / About</span><h2>Learning by building.</h2><p>My interests include cybersecurity, system administration, digital forensics and defensive security automation. I develop practical projects and study how systems work through controlled labs.</p></section><section className="portfolio-content" id="skills"><span className="section-label">03 / Technical focus</span><h2>Skills.</h2><div className="project-grid">{['Python & Bash','Linux & Windows','Active Directory','Security auditing','File integrity','Backup & recovery'].map(s=><div className="project" key={s}>{s}</div>)}</div></section><section className="portfolio-content" id="resume"><span className="section-label">04 / Professional profile</span><h2>Résumé &amp; certifications.</h2><p className="mb-8">Cybersecurity enthusiast with hands-on training in security operations, cloud security, threat intelligence and vulnerability assessment. Focused on building practical tools and developing defensive security and systems skills.</p><div className="mb-10 flex flex-wrap gap-3"><a className="rounded-lg bg-green-400 px-5 py-3 font-bold text-black hover:bg-green-300" href="https://www.linkedin.com/in/ogabek-sobirjonov">LinkedIn <ArrowUpRight size={16} className="inline"/></a><a className="rounded-lg border border-green-400/30 px-5 py-3 font-semibold text-green-300" href="https://github.com/cybrg4ever">GitHub <ArrowUpRight size={16} className="inline"/></a></div><h3 className="mb-6">Licenses &amp; certifications</h3><div className="grid gap-4 md:grid-cols-2">{certifications.map(([title,issuer,date,description])=><article className="project" key={title}><div className="flex items-center justify-between gap-3"><span className="section-label">{issuer}</span><Award size={24} className="shrink-0 text-green-400" aria-hidden="true"/></div><h3>{title}</h3><span className="font-mono text-xs text-zinc-400">{date}</span><p>{description}</p></article>)}</div><h3 className="mb-4 mt-10">Previous membership &amp; training</h3><article className="project"><div className="section-label">ISC2</div><h3>ISC2 Candidate</h3><span className="font-mono text-xs text-zinc-400">June 2025 – June 2026 · Expired</span><p>Completed the Certified in Cybersecurity (CC) training course. Training completion is not a claim of CC certification.</p></article></section><footer className="portfolio-content"><a href="https://github.com/cybrg4ever">CYBRG / GitHub ↗</a></footer></>}

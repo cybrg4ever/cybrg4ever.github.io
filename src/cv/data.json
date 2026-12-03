@@ -1,0 +1,130 @@
+{
+  "languages": {
+    "en": {
+      "label": "English",
+      "headline": "Cybersecurity Student | AI-Assisted Developer | Systems Administration",
+      "sections": [
+        [
+          "Professional summary",
+          [
+            "Final-year cybersecurity student with practical Arch Linux administration, Windows and Active Directory lab experience, and structured network security training. Uses generative AI to define requirements, refine prompts, build applications, troubleshoot and review generated code. Developing SOC skills and preparing for CompTIA Security+. Open to IT support, junior cybersecurity, systems administration, AI-assisted development and AI automation roles."
+          ]
+        ],
+        [
+          "Technical skills",
+          [
+            "Systems: Arch Linux, Windows, Active Directory, troubleshooting",
+            "Security: Network fundamentals, security auditing, SOC, threat intelligence, IAM",
+            "Development: Python, Bash, PowerShell, React/TypeScript (AI-assisted), Git, GitHub Actions",
+            "AI-assisted development: Prompt engineering, requirements refinement, code review, iterative debugging and technical documentation"
+          ]
+        ],
+        [
+          "Projects",
+          [
+            "AD Privilege Change Investigator — Investigates privileged group membership changes and Windows security events.",
+            "File Integrity Checker — Python SHA-256 baseline comparison for added, modified and deleted files.",
+            "Versioned Backup & Recovery — Python application for versioned backups, verification and restoration.",
+            "CYBRG.SEC & Silk Rootkit — AI-assisted React portfolio and technical blog with CSP, Semgrep, dependency audits and automated GitHub Pages deployment."
+          ]
+        ],
+        [
+          "Education & training",
+          [
+            "Cybersecurity, IDU Tashkent | University of Wolverhampton partnership programme; expected graduation: Summer 2027.",
+            "Haad Training Centre | Seven-month Active Directory & Network Security programme aligned with OffSec PEN-100/PEN-200; completed 2025."
+          ]
+        ]
+      ],
+      "certTitle": "Selected certifications",
+      "download": "Download CV (PDF)"
+    },
+    "uz": {
+      "label": "O‘zbekcha",
+      "headline": "Kiberxavfsizlik talabasi | AI yordamida dasturlash | Tizim administratsiyasi",
+      "sections": [
+        [
+          "Kasbiy profil",
+          [
+            "Kiberxavfsizlik yo‘nalishining bitiruvchi kurs talabasi. Arch Linux administratsiyasi, Windows va Active Directory laboratoriyasi hamda tarmoq xavfsizligi bo‘yicha amaliy tajribaga ega. Generativ AI yordamida talablarni aniqlash, promptlarni takomillashtirish, dastur yaratish, xatolarni tuzatish va kodni tekshirish bilan shug‘ullanadi. SOC ko‘nikmalarini rivojlantirmoqda va CompTIA Security+ imtihoniga tayyorlanmoqda. IT yordam, junior kiberxavfsizlik, tizim administratsiyasi, AI yordamida dasturlash va avtomatlashtirish lavozimlariga ochiq."
+          ]
+        ],
+        [
+          "Texnik ko‘nikmalar",
+          [
+            "Tizimlar: Arch Linux, Windows, Active Directory, nosozliklarni bartaraf etish",
+            "Xavfsizlik: Tarmoq asoslari, xavfsizlik auditi, SOC, tahdidlar tahlili, IAM",
+            "Dasturlash: Python, Bash, PowerShell, React/TypeScript (AI yordamida), Git, GitHub Actions",
+            "AI yordamida ishlash: Prompt engineering, talablarni aniqlashtirish, kodni tekshirish, xatolarni tuzatish va texnik hujjatlar"
+          ]
+        ],
+        [
+          "Loyihalar",
+          [
+            "AD Privilege Change Investigator — Imtiyozli guruhlar tarkibidagi o‘zgarishlar va Windows xavfsizlik hodisalarini tahlil qilish.",
+            "File Integrity Checker — SHA-256 orqali qo‘shilgan, o‘zgargan va o‘chirilgan fayllarni aniqlovchi Python dasturi.",
+            "Versioned Backup & Recovery — Zaxira nusxalarini versiyalash, tekshirish va tiklash uchun Python dasturi.",
+            "CYBRG.SEC va Silk Rootkit — AI yordamida yaratilgan React portfolio va texnik blog; CSP, Semgrep, bog‘liqliklar auditi va GitHub Pages orqali avtomatik joylashtirish."
+          ]
+        ],
+        [
+          "Ta’lim va kurslar",
+          [
+            "Kiberxavfsizlik, IDU Tashkent | University of Wolverhampton hamkorlik dasturi; kutilayotgan bitiruv: 2027-yil yozi.",
+            "Haad Training Centre | Active Directory va tarmoq xavfsizligi bo‘yicha 7 oylik, OffSec PEN-100/PEN-200 ga mos kurs; 2025-yilda yakunlangan."
+          ]
+        ]
+      ],
+      "certTitle": "Asosiy sertifikatlar",
+      "download": "CV yuklab olish (PDF)"
+    },
+    "ru": {
+      "label": "Русский",
+      "headline": "Студент по кибербезопасности | Разработка с ИИ | Системное администрирование",
+      "sections": [
+        [
+          "Профессиональный профиль",
+          [
+            "Студент выпускного курса по кибербезопасности с практическим опытом администрирования Arch Linux, работы с Windows и лабораторией Active Directory. Использую генеративный ИИ для уточнения требований, разработки приложений, улучшения промптов, отладки и проверки кода. Развиваю навыки SOC и готовлюсь к CompTIA Security+. Рассматриваю начальные позиции в IT-поддержке, кибербезопасности, системном администрировании, разработке с ИИ и автоматизации."
+          ]
+        ],
+        [
+          "Технические навыки",
+          [
+            "Системы: Arch Linux, Windows, Active Directory, устранение неисправностей",
+            "Безопасность: Основы сетей, аудит безопасности, SOC, анализ угроз, IAM",
+            "Разработка: Python, Bash, PowerShell, React/TypeScript (с ИИ), Git, GitHub Actions",
+            "Работа с ИИ: Промпт-инжиниринг, уточнение требований, проверка кода, итеративная отладка и техническая документация"
+          ]
+        ],
+        [
+          "Проекты",
+          [
+            "AD Privilege Change Investigator — Анализ изменений состава привилегированных групп и событий безопасности Windows.",
+            "File Integrity Checker — Инструмент Python для выявления добавленных, изменённых и удалённых файлов с помощью SHA-256.",
+            "Versioned Backup & Recovery — Приложение Python для версионного резервного копирования, проверки и восстановления файлов.",
+            "CYBRG.SEC и Silk Rootkit — Портфолио React и технический блог, созданные с помощью ИИ; CSP, Semgrep, аудит зависимостей и автоматический деплой GitHub Pages."
+          ]
+        ],
+        [
+          "Образование и обучение",
+          [
+            "Кибербезопасность, IDU Tashkent | Партнёрская программа University of Wolverhampton; ожидаемый выпуск: лето 2027 г.",
+            "Haad Training Centre | Семимесячный курс Active Directory и сетевой безопасности по программе, соответствующей OffSec PEN-100/PEN-200; завершён в 2025 г."
+          ]
+        ]
+      ],
+      "certTitle": "Основные сертификаты",
+      "download": "Скачать резюме (PDF)"
+    }
+  },
+  "certs": [
+    "Certified Cyber Security Analyst (C3SA) — CyberWarFare Labs, 10/2026",
+    "Blue Team Fundamentals (BTF) — CyberWarFare Labs, 10/2026",
+    "Certified Multi-Cloud Red Team Analyst (MCRTA) — CyberWarFare Labs, 10/2026",
+    "Red Team Infrastructure Developer (CRT-ID) — CyberWarFare Labs, 08/2026",
+    "Foundation Level Threat Intelligence Analyst — arcX, 08/2026",
+    "Ethical Hacker — Cisco, 08/2026",
+    "HPTC — Haad Training Centre, 08/2025"
+  ]
+}

@@ -1,38 +1,79 @@
-name: Deploy portfolio
+name: Secure portfolio CI and deployment
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: '23 5 * * 1'
   workflow_dispatch:
 permissions:
   contents: read
-  pages: write
-  id-token: write
 concurrency:
-  group: pages
+  group: portfolio-${{ github.ref }}
   cancel-in-progress: true
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - uses: actions/configure-pages@v5
+      - name: Check committed files for credential patterns
+        run: node scripts/security-check.mjs
+      - name: Install dependencies without lifecycle scripts
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci --ignore-scripts --no-audit
+          else
+            npm install --ignore-scripts --no-audit
+          fi
+      - name: Audit runtime and development dependencies
+        run: npm audit --audit-level=high
+      - name: Install static analyzer
+        run: |
+          python3 -m venv "$RUNNER_TEMP/semgrep-env"
+          "$RUNNER_TEMP/semgrep-env/bin/pip" install semgrep==1.188.0
+      - name: Static security analysis of active application
+        env:
+          SEMGREP_SEND_METRICS: 'off'
+        run: |
+          "$RUNNER_TEMP/semgrep-env/bin/semgrep" scan --config .semgrep.yml --error --metrics=off --disable-version-check src/App.tsx src/main.tsx src/components/ui/cyber-matrix-hero.tsx
+      - name: Build portfolio
+        run: npm run build
+      - name: Verify compiled browser security policy
+        run: node scripts/security-check.mjs --dist
+      - name: Generate software bill of materials
+        run: npm sbom --sbom-format cyclonedx > sbom.cdx.json
+      - name: Retain dependency evidence
+        uses: actions/upload-artifact@v4
         with:
-          enablement: true
-      - run: npm install
-      - run: npm run build
-      - uses: actions/upload-pages-artifact@v3
+          name: dependency-evidence
+          path: |
+            sbom.cdx.json
+            package-lock.json
+          retention-days: 14
+      - name: Upload site artifact
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+        uses: actions/upload-pages-artifact@v3
         with:
           path: dist
   deploy:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
     needs: build
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Deploy
+      - name: Deploy verified build
         id: deployment
         uses: actions/deploy-pages@v4

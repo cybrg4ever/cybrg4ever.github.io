@@ -1,0 +1,22 @@
+rules:
+  - id: browser-no-eval
+    languages: [javascript, typescript]
+    severity: ERROR
+    message: Avoid dynamic execution of strings in browser code.
+    pattern-either:
+      - pattern: eval(...)
+      - pattern: new Function(...)
+  - id: browser-no-raw-html
+    languages: [javascript, typescript]
+    severity: ERROR
+    message: Use React escaping or textContent instead of raw HTML sinks.
+    pattern-either:
+      - pattern: $EL.innerHTML = $VALUE
+      - pattern: $EL.outerHTML = $VALUE
+      - pattern: $EL.insertAdjacentHTML(...)
+      - pattern: document.write(...)
+  - id: browser-no-dangerous-react-html
+    languages: [javascript, typescript]
+    severity: ERROR
+    message: Avoid injecting raw HTML through React.
+    pattern-regex: 'dangerouslySetInnerHTML\s*='

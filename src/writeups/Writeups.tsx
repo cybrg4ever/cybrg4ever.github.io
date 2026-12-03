@@ -1,13 +1,17 @@
 import { useEffect, useState } from 'react'
 import { ArrowLeft, ArrowRight, BookOpen, Search, Send } from 'lucide-react'
-import { articles } from './catalog'
+import { articles as builtIn } from './catalog'
+import {cloud} from '../studio/cloud'
 import Markdown, {headingId} from './Markdown'
 
-const categories=['All',...new Set(articles.map(a=>a.category))]
+
 const readTime=(body:string)=>Math.max(1,Math.ceil(body.trim().split(/\s+/).length/200))
 const getSlug=()=>window.location.hash.slice(1).split('/')[0]
 function SilkMark(){return <svg viewBox="0 0 80 80" width="48" height="48" aria-hidden="true" className="shrink-0"><circle cx="40" cy="40" r="38" fill="#101b2b" stroke="#29394c"/><path d="M23 63V34Q23 20 40 8Q57 20 57 34V63M29 63V35Q29 24 40 16Q51 24 51 35V63M16 64H64" stroke="#e9a43c" strokeWidth="1.6" fill="none"/><text x="40" y="51" fontSize="29" fontFamily="monospace" textAnchor="middle" fill="#28d9c5">#</text><circle cx="32" cy="70" r="1.2" fill="#e9a43c"/><circle cx="40" cy="70" r="1.2" fill="#e9a43c"/><circle cx="48" cy="70" r="1.2" fill="#e9a43c"/></svg>}
 export default function Writeups(){
+  const [articles,setArticles]=useState(builtIn)
+  useEffect(()=>{let active=true;void cloud.from('studio_articles').select('slug,title,category,tags,description,body').then(({data,error})=>{if(active&&!error&&data){const merged=new Map(builtIn.map(a=>[a.slug,a]));for(const a of data)merged.set(a.slug,a);setArticles([...merged.values()])}});return()=>{active=false}},[])
+  const categories=['All',...new Set(articles.map(a=>a.category))]
   const [query,setQuery]=useState('')
   const [category,setCategory]=useState('All')
   const [slug,setSlug]=useState(getSlug)

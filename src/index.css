@@ -150,3 +150,11 @@ a:focus-visible{outline:2px solid #4ade80;outline-offset:5px}
 .cybrg-page .portfolio-content button.rounded-lg[aria-pressed=true]{background:var(--btn-secondary);color:var(--ink);border-color:var(--btn-outline)}
 .cybrg-page .matrix-panel a:active,.cybrg-page .portfolio-content a.rounded-lg:active,.cybrg-page .portfolio-content button.rounded-lg:active{transform:scale(.97)}
 @media(prefers-reduced-motion:reduce){.cybrg-page .matrix-panel a:active,.cybrg-page .portfolio-content a.rounded-lg:active,.cybrg-page .portfolio-content button.rounded-lg:active{transform:none}}
+
+/* Section navigation: compact rounded outline buttons. */
+.cybrg-page .nav-links{gap:7px;flex-wrap:wrap}
+.cybrg-page .nav-links a{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;min-height:36px;padding:7px 12px;border:1px solid var(--btn-outline);border-radius:13px;background:var(--btn-secondary);color:var(--ink);font-weight:550;transition:background .2s,transform .18s;box-shadow:inset 0 1px 0 var(--shine)}
+.cybrg-page .nav-links a:hover{background:var(--btn-hover);color:var(--ink)}
+.cybrg-page .nav-links a:active{transform:scale(.96)}
+@media(max-width:700px){.cybrg-page .nav-links{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;max-width:100%;padding:4px 2px;scrollbar-width:none;gap:6px}.cybrg-page .nav-links::-webkit-scrollbar{display:none}.cybrg-page .nav-links a{flex:0 0 auto;min-height:36px;padding:7px 10px;font-size:11px;border-radius:12px}.cybrg-page .nav-inner{grid-template-columns:minmax(0,1fr) auto}}
+@media(prefers-reduced-motion:reduce){.cybrg-page .nav-links a:active{transform:none}}

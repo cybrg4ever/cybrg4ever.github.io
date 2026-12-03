@@ -2,12 +2,12 @@
   "languages": {
     "en": {
       "label": "English",
-      "headline": "Cybersecurity Student | AI-Assisted Developer | Systems Administration",
+      "headline": "Cybersecurity Student | Linux & Systems Administration",
       "sections": [
         [
           "Professional summary",
           [
-            "Final-year cybersecurity student with practical Arch Linux administration, Windows and Active Directory lab experience, and structured network security training. Uses generative AI to define requirements, refine prompts, build applications, troubleshoot and review generated code. Developing SOC skills and preparing for CompTIA Security+. Open to IT support, junior cybersecurity, systems administration, AI-assisted development and AI automation roles."
+            "Final-year cybersecurity student with hands-on experience in Arch Linux, Windows and an Active Directory lab. Completed structured training in network security and penetration testing. Currently developing SOC skills and preparing for CompTIA Security+. Interested in IT support, junior cybersecurity, SOC, systems administration and junior development roles."
           ]
         ],
         [
@@ -15,8 +15,8 @@
           [
             "Systems: Arch Linux, Windows, Active Directory, troubleshooting",
             "Security: Network fundamentals, security auditing, SOC, threat intelligence, IAM",
-            "Development: Python, Bash, PowerShell, React/TypeScript (AI-assisted), Git, GitHub Actions",
-            "AI-assisted development: Prompt engineering, requirements refinement, code review, iterative debugging and technical documentation"
+            "Development: Python, Bash, PowerShell, React/TypeScript, Git, GitHub Actions",
+            "AI tools: Prompt writing, technical research, troubleshooting and reviewing generated code"
           ]
         ],
         [
@@ -41,12 +41,12 @@
     },
     "uz": {
       "label": "O‘zbekcha",
-      "headline": "Kiberxavfsizlik talabasi | AI yordamida dasturlash | Tizim administratsiyasi",
+      "headline": "Kiberxavfsizlik talabasi | Linux va tizim administratsiyasi",
       "sections": [
         [
           "Kasbiy profil",
           [
-            "Kiberxavfsizlik yo‘nalishining bitiruvchi kurs talabasi. Arch Linux administratsiyasi, Windows va Active Directory laboratoriyasi hamda tarmoq xavfsizligi bo‘yicha amaliy tajribaga ega. Generativ AI yordamida talablarni aniqlash, promptlarni takomillashtirish, dastur yaratish, xatolarni tuzatish va kodni tekshirish bilan shug‘ullanadi. SOC ko‘nikmalarini rivojlantirmoqda va CompTIA Security+ imtihoniga tayyorlanmoqda. IT yordam, junior kiberxavfsizlik, tizim administratsiyasi, AI yordamida dasturlash va avtomatlashtirish lavozimlariga ochiq."
+            "Kiberxavfsizlik yo‘nalishining bitiruvchi kurs talabasiman. Arch Linux, Windows va Active Directory laboratoriyasida amaliy tajribam bor. Tarmoq xavfsizligi va penetratsion testlash bo‘yicha kursni tamomlaganman. Hozir SOC ko‘nikmalarini rivojlantiryapman va CompTIA Security+ imtihoniga tayyorlanyapman. IT yordam, kiberxavfsizlik, SOC, tizim administratsiyasi va boshlang‘ich dasturchi lavozimlariga qiziqaman."
           ]
         ],
         [
@@ -54,8 +54,8 @@
           [
             "Tizimlar: Arch Linux, Windows, Active Directory, nosozliklarni bartaraf etish",
             "Xavfsizlik: Tarmoq asoslari, xavfsizlik auditi, SOC, tahdidlar tahlili, IAM",
-            "Dasturlash: Python, Bash, PowerShell, React/TypeScript (AI yordamida), Git, GitHub Actions",
-            "AI yordamida ishlash: Prompt engineering, talablarni aniqlashtirish, kodni tekshirish, xatolarni tuzatish va texnik hujjatlar"
+            "Dasturlash: Python, Bash, PowerShell, React/TypeScript, Git, GitHub Actions",
+            "AI vositalari: Prompt yozish, texnik izlanish, nosozliklarni aniqlash va yaratilgan kodni tekshirish"
           ]
         ],
         [
@@ -80,12 +80,12 @@
     },
     "ru": {
       "label": "Русский",
-      "headline": "Студент по кибербезопасности | Разработка с ИИ | Системное администрирование",
+      "headline": "Студент по кибербезопасности | Linux и системное администрирование",
       "sections": [
         [
           "Профессиональный профиль",
           [
-            "Студент выпускного курса по кибербезопасности с практическим опытом администрирования Arch Linux, работы с Windows и лабораторией Active Directory. Использую генеративный ИИ для уточнения требований, разработки приложений, улучшения промптов, отладки и проверки кода. Развиваю навыки SOC и готовлюсь к CompTIA Security+. Рассматриваю начальные позиции в IT-поддержке, кибербезопасности, системном администрировании, разработке с ИИ и автоматизации."
+            "Студент выпускного курса по кибербезопасности. Имею практический опыт работы с Arch Linux, Windows и лабораторией Active Directory. Прошёл обучение по сетевой безопасности и тестированию на проникновение. Развиваю навыки SOC и готовлюсь к CompTIA Security+. Интересуют начальные позиции в IT-поддержке, кибербезопасности, SOC, системном администрировании и разработке."
           ]
         ],
         [
@@ -93,8 +93,8 @@
           [
             "Системы: Arch Linux, Windows, Active Directory, устранение неисправностей",
             "Безопасность: Основы сетей, аудит безопасности, SOC, анализ угроз, IAM",
-            "Разработка: Python, Bash, PowerShell, React/TypeScript (с ИИ), Git, GitHub Actions",
-            "Работа с ИИ: Промпт-инжиниринг, уточнение требований, проверка кода, итеративная отладка и техническая документация"
+            "Разработка: Python, Bash, PowerShell, React/TypeScript, Git, GitHub Actions",
+            "Инструменты ИИ: составление промптов, технический поиск, устранение ошибок и проверка сгенерированного кода"
           ]
         ],
         [

@@ -83,3 +83,20 @@ a:focus-visible{outline:2px solid #4ade80;outline-offset:5px}
 .silk-footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:#94a3b8;font-size:13px}
 .silk-footer a:hover{color:var(--silk-accent)}
 @media(max-width:560px){.silk-brand{font-size:12px;gap:6px}.silk-brand svg{width:34px;height:34px}.silk-hero{padding:26px 20px}.silk-hero-mark svg{width:140px;height:140px}}
+
+/* Persistent background, main portfolio only */
+.cybrg-page{position:relative;isolation:isolate;min-height:100vh;background:#050705}
+.cybrg-page .matrix-backdrop{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:#050705}
+.cybrg-page .matrix-grid{opacity:.72}
+.cybrg-page .matrix-tile{cursor:default}
+.cybrg-page .matrix-ambient{position:absolute;inset:-15%;background:radial-gradient(ellipse at 25% 30%,#00a34416,transparent 45%),radial-gradient(ellipse at 78% 65%,#35cf6012,transparent 48%);animation:cybrg-ambient 24s ease-in-out infinite alternate;will-change:transform}
+.cybrg-page .matrix-scan{position:absolute;inset:0;background:linear-gradient(180deg,transparent 0%,#42ff7410 48%,#42ff7418 50%,transparent 54%);height:48%;animation:cybrg-scan 15s linear infinite;will-change:transform}
+.cybrg-page .portfolio-content{position:relative;background:#050705a8;border-bottom-color:#4ade8020}
+.cybrg-page .project{background:#0b100ceF;box-shadow:0 8px 28px #0003}
+.cybrg-page .project:hover{box-shadow:0 8px 28px #0005,0 0 22px #4ade8010}
+.cybrg-page .matrix-panel{animation:cybrg-panel 9s ease-in-out infinite alternate}
+@keyframes cybrg-ambient{from{transform:translate3d(-3%,1%,0)}to{transform:translate3d(4%,-3%,0)}}
+@keyframes cybrg-scan{from{transform:translateY(-105%)}to{transform:translateY(215%)}}
+@keyframes cybrg-panel{from{box-shadow:0 0 70px #00ff4110}to{box-shadow:0 0 100px #00ff4120}}
+@media(max-width:600px){.cybrg-page .matrix-grid{opacity:.5}.cybrg-page .matrix-scan{opacity:.5}.cybrg-page .portfolio-content{background:#050705b8}}
+@media(prefers-reduced-motion:reduce){.cybrg-page .matrix-scan{display:none}.cybrg-page .matrix-ambient,.cybrg-page .matrix-panel{animation:none!important;will-change:auto}}

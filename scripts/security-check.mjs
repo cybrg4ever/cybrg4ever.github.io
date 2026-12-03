@@ -23,9 +23,11 @@ for (const path of tracked) {
   }
 }
 if (process.argv.includes('--dist')) {
-  const html = readFileSync(join('dist','index.html'),'utf8');
+  for (const page of ['index.html','writeups/index.html']) {
+  const html = readFileSync(join('dist',page),'utf8');
   if (!html.includes("script-src 'self'") || !html.includes("object-src 'none'") || !html.includes("base-uri 'none'")) { console.error('Required CSP missing from build'); failures++; }
   if (/<script\b[^>]*\bsrc=["'](?:https?:)?\/\//i.test(html)) { console.error('Unexpected external script'); failures++; }
+}
 }
 if (failures) process.exitCode=1;
 else console.log('Credential-pattern and applicable build policy checks passed.');

@@ -42,9 +42,14 @@ jobs:
         env:
           SEMGREP_SEND_METRICS: 'off'
         run: |
-          "$RUNNER_TEMP/semgrep-env/bin/semgrep" scan --config .semgrep.yml --error --metrics=off --disable-version-check src/App.tsx src/main.tsx src/components/ui/cyber-matrix-hero.tsx src/writeups
+          "$RUNNER_TEMP/semgrep-env/bin/semgrep" scan --config .semgrep.yml --error --metrics=off --disable-version-check src/App.tsx src/main.tsx src/components/ui/cyber-matrix-hero.tsx src/writeups src/cv
       - name: Build portfolio
         run: npm run build
+      - name: Generate multilingual CV PDFs
+        run: |
+          python3 -m venv "$RUNNER_TEMP/cv-env"
+          "$RUNNER_TEMP/cv-env/bin/pip" install reportlab==4.4.10
+          "$RUNNER_TEMP/cv-env/bin/python" scripts/build-cvs.py
       - name: Verify compiled browser security policy
         run: node scripts/security-check.mjs --dist
       - name: Generate software bill of materials

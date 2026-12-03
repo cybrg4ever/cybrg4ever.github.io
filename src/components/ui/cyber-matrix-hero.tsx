@@ -13,6 +13,18 @@ export default function CyberMatrixHero() {
     const grid = gridRef.current;
     if (!grid) return;
     let frame = 0;
+    let lastTick = 0;
+    let animation = 0;
+    const tick = (time: number) => {
+      if (time-lastTick > 180 && !document.hidden && tiles.length) {
+        lastTick=time;
+        for(let n=0;n<Math.min(7,tiles.length);n++) {
+          const t=tiles[Math.floor(Math.random()*tiles.length)];
+          t.textContent=randomChar();
+        }
+      }
+      animation=requestAnimationFrame(tick);
+    };
     let tiles: HTMLDivElement[] = [];
     const createGrid = () => {
       const cols = Math.min(100, Math.max(1, Math.floor(grid.clientWidth / 48)));
@@ -53,17 +65,18 @@ export default function CyberMatrixHero() {
     };
     const resize = new ResizeObserver(createGrid);
     resize.observe(grid);
-    const hero = grid.parentElement!;
+    const hero = grid.closest('.cybrg-page') || grid.parentElement!;
     hero.addEventListener('pointermove',move);
     hero.addEventListener('pointerleave',leave);
     grid.addEventListener('click',click);
     createGrid();
-    return () => { resize.disconnect(); cancelAnimationFrame(frame); hero.removeEventListener('pointermove',move); hero.removeEventListener('pointerleave',leave); grid.removeEventListener('click',click); grid.replaceChildren(); };
+    if (!reduced) animation=requestAnimationFrame(tick);
+    return () => { resize.disconnect(); cancelAnimationFrame(frame); cancelAnimationFrame(animation); hero.removeEventListener('pointermove',move); hero.removeEventListener('pointerleave',leave); grid.removeEventListener('click',click); grid.replaceChildren(); };
   }, [reduced]);
   const variants = {hidden:{opacity:0,y:20},visible:(i:number)=>({opacity:1,y:0,transition:{delay:reduced?0:i*.16+.2,duration:reduced?0:.7,ease:'easeInOut' as const}})};
   const reveal = {variants,initial:reduced?false:'hidden',animate:'visible'};
-  return <section id="top" className="matrix-hero relative isolate flex min-h-[100svh] w-full items-center justify-center overflow-hidden bg-black px-5 py-28">
-    <div ref={gridRef} className="matrix-grid" aria-hidden="true"/>
+  return <section id="top" className="matrix-hero relative flex min-h-[100svh] w-full items-center justify-center px-5 py-28">
+    <div className="matrix-backdrop" aria-hidden="true"><div ref={gridRef} className="matrix-grid"/><div className="matrix-ambient"/><div className="matrix-scan"/></div>
     <div className="matrix-panel relative z-10 w-full max-w-3xl rounded-2xl border border-white/10 bg-black/75 px-6 py-12 text-center backdrop-blur-md sm:px-12 sm:py-16">
       <motion.div {...reveal} custom={0} className="mb-6 inline-flex items-center gap-2 rounded-full border border-green-500/25 bg-green-500/10 px-4 py-2 text-xs font-mono uppercase tracking-widest text-green-300"><Code size={16}/> Cybersecurity / Systems</motion.div>
       <motion.h1 {...reveal} custom={1} className="mb-5 bg-linear-to-b from-white to-zinc-400 bg-clip-text text-6xl font-black tracking-tighter text-transparent sm:text-8xl">CYBRG<span className="text-green-400">.</span></motion.h1>

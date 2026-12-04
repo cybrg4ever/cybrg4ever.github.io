@@ -1,0 +1,6 @@
+@import '@fontsource/fira-code/400.css';
+.silk-rootkit,.silk-rootkit .site-nav,.silk-rootkit .writeup-prose,.silk-rootkit .project,.silk-rootkit h1,.silk-rootkit h2,.silk-rootkit h3,.silk-rootkit button,.silk-rootkit input{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;letter-spacing:normal}
+.silk-rootkit h1{font-weight:600;letter-spacing:-.035em}
+.silk-rootkit h2,.silk-rootkit h3{font-weight:600;letter-spacing:-.015em}
+.silk-rootkit .writeup-prose{line-height:1.8}
+.silk-rootkit pre,.silk-rootkit code{font-family:'Fira Code',monospace;letter-spacing:normal}
